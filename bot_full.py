@@ -4,7 +4,7 @@ from datetime import datetime
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup, ReplyKeyboardMarkup, KeyboardButton
 from telegram.ext import Application, CommandHandler, MessageHandler, CallbackQueryHandler, filters, ContextTypes
 
-TOKEN = "BU_YERGA_TOKENINGIZNI_YOZING"
+TOKEN = "7978247870:AAH7xz1ls6rwVF0NaXRYxMXaSTzdblKkhYs"
 
 # ══════════════════════════════════════════════════════════
 # FANLAR VA DARAJALAR
